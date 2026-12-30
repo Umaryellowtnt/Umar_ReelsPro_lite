@@ -1,0 +1,21 @@
+# своё у каждого: в общий репозиторий не попадает
+my-setup.json
+my-notes.md
+my-study.json
+scan.json
+effect-check/
+reels/
+.venv/
+check/
+# тяжёлое и рабочее
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.aep
+*.aep.*
+!references/*.mp4
+!examples/**/*.mp4
+__pycache__/
+.DS_Store

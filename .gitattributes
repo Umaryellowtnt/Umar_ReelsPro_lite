@@ -1,0 +1,12 @@
+*.pdf binary
+*.jsxbin binary
+*.ttf binary
+*.aep binary
+*.mp4 binary
+*.webp binary
+*.jpg binary
+*.png binary
+*.jsx text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
